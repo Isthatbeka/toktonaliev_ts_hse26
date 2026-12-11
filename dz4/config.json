@@ -1,0 +1,15 @@
+{
+  "data": {
+    "validation_start": "2011-09-16",
+    "test_start": "2011-10-14",
+    "context": 28,
+    "horizon": 14,
+    "origin_step": 14,
+    "train_stride": 5,
+    "min_active_days": 12,
+    "zero_share_bounds": [0.50, 0.80],
+    "baseline_history": 112
+  },
+  "model": {"hidden_sizes": [16, 24], "quantiles": [0.1, 0.5, 0.9]},
+  "fit": {"batch_size": 512, "epochs": 14, "patience": 3, "lr": 0.002, "seed": 42}
+}
